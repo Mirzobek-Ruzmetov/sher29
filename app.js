@@ -1,31 +1,41 @@
-// Number Methods
-let num = 10_000_000;
-let myNum = 4.1
+let isMember = true;
+let discount = isMember ? 0.2 : 0;
 
-// Rounding
-console.log(Math.round(myNum)); // normal yaxlitlash
-console.log(Math.floor(myNum)); // pastga yaxlitlash
-console.log(Math.ceil(myNum)); // yuqoriga yaxlitlash
-console.log(Math.trunc(myNum)); // nuqtadan keyingi qismini tashlab yuboradi
+let isMember = false;
+let discount = isMember ? 0.2 : 0;
 
-// isNaN - son bolmagan ma'lumot turimi 
-// NaN - Not a Number - Son emas
-console.log(isNaN("abs")); // true
-console.log(NaN === NaN); // false
+(condition) ? expression1 : expression2
 
-// isFinite 
-console.log(isFinite("abs")); // false
-console.log(isFinite(10)); // true
-console.log(isFinite(Infinity)); // false
+switch(expression) {
+  case x:
+    // code block
+    break;
+  case y:
+    // code block
+    break;
+  default:
+    // code block
+}
 
-// parseInt and parseFloat
-// parseInt - butun songa ogirish
-console.log(parseInt("100.9inc"));
-// parseFloat - qoldiq, haqiqiy songa ogirish
-console.log(parseFloat("100.9px"));
-
-let num2 = 123.45678912345
-console.log(num2.toFixed(3)); // 123,456 string
-
-let randomNumber = Math.floor(Math.random() *100)
-console.log(randomNumber); 
+switch (new Date().getDay()) {
+  case 0:
+    day = "Sunday";
+    break;
+  case 1:
+    day = "Monday";
+    break;
+  case 2:
+     day = "Tuesday";
+    break;
+  case 3:
+    day = "Wednesday";
+    break;
+  case 4:
+    day = "Thursday";
+    break;
+  case 5:
+    day = "Friday";
+    break;
+  case 6:
+    day = "Saturday";
+}
